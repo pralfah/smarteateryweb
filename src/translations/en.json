@@ -1,0 +1,319 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products & Services",
+    "software": "Software",
+    "hardware": "Hardware",
+    "service": "Service",
+    "types": "Restaurant Types",
+    "retail": "Retail",
+    "cafe": "Small Restaurant / Café",
+    "general": "General Restaurant",
+    "large": "Large Restaurant",
+    "buffet": "Buffet Restaurant",
+    "franchise": "Franchise",
+    "blog": "Blog",
+    "articles": "Articles",
+    "videos": "Video Reviews",
+    "faq": "FAQ",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "hours": "Business Hours",
+    "clients": "Our Clients",
+    "lineBtn": "Contact LINE"
+  },
+
+  "footer": {
+    "tagline": "One-stop solution for retails and restaurants",
+    "products": "Products & Services",
+    "types": "Restaurant Types",
+    "info": "Company Info",
+    "tel": "081-455-2020",
+    "email": "sales@smart-eatery.com",
+    "line": "@smarteatery",
+    "facebook": "Smart Eatery - โปรแกรมร้านอาหาร",
+    "website": "www.smarteaterygroup.com",
+    "hours": "Mon–Fri 9:00–18:00",
+    "copyright": "© 2025 Smart Eatery Group. All rights reserved.",
+    "lineCtaLabel": "Contact Us via LINE"
+  },
+
+  "home": {
+    "heroHeadline": "The Smartest Restaurant\nManagement System",
+    "heroSub": "Easy Restaurant POS — All-in-One Solution",
+    "heroCta": "Contact Us via LINE",
+    "heroSecondaryCta": "View Products",
+    "socialProof": "Trusted by 500+ restaurants across Thailand",
+    "whyTitle": "Why Choose Smart Eatery?",
+    "features": {
+      "easy": { "title": "Easy to Use", "desc": "Thai UI, no IT knowledge required. Get started immediately." },
+      "realtime": { "title": "Real-Time Data", "desc": "Sales, top items, and staff performance at a glance." },
+      "ai": { "title": "AI Analytics", "desc": "Ask about your restaurant in Thai via LINE.", "badge": "NEW" },
+      "allTypes": { "title": "Supports All Types", "desc": "From small cafés to large franchise chains." },
+      "hardware": { "title": "Full Hardware Packages", "desc": "Complete hardware bundles, ready to install." },
+      "support": { "title": "After-Sales Service", "desc": "Thai team, on-site support, dedicated to your success." }
+    },
+    "productsTitle": "Our Products & Services",
+    "productSoftware": { "title": "Software", "desc": "Easy Restaurant POS — smart management system for any restaurant size." },
+    "productHardware": { "title": "Hardware", "desc": "High-quality POS hardware bundles, ready to use, great value." },
+    "productService": { "title": "Service", "desc": "Installation, training, and after-sales support by professionals." },
+    "learnMore": "Learn More",
+    "typesTitle": "Suits Every Type of Restaurant",
+    "types": {
+      "retail": "Retail",
+      "cafe": "Café",
+      "general": "General Restaurant",
+      "large": "Large Restaurant",
+      "buffet": "Buffet",
+      "franchise": "Franchise"
+    },
+    "statsLabel1": "Trusted Restaurants",
+    "statsLabel2": "Years Experience",
+    "statsLabel3": "Nationwide Service",
+    "stat1": "500+",
+    "stat2": "10+",
+    "stat3": "All Thailand",
+    "testimonialsTitle": "What Our Customers Say",
+    "testimonials": [
+      {
+        "quote": "Very easy to use. Staff learned within a day. Sales and reports are clear. Very impressed!",
+        "name": "Khun Somchai",
+        "restaurant": "Krua Somchai Restaurant, Bangkok"
+      },
+      {
+        "quote": "Switching from our old system to Smart Eatery made managing the café so much easier. The support team is amazing.",
+        "name": "Khun Napa",
+        "restaurant": "Baan Napa Café, Chiang Mai"
+      },
+      {
+        "quote": "The time-based buffet system works perfectly. It really helped reduce waste and increase revenue.",
+        "name": "Khun Wichai",
+        "restaurant": "International Buffet, Pattaya"
+      }
+    ],
+    "finalCtaTitle": "Ready to Get Started?",
+    "finalCtaSub": "Contact Smart Eatery today and let us design the perfect system for your restaurant.",
+    "finalCtaBtn": "Contact Us via LINE"
+  },
+
+  "products": {
+    "title": "Products & Services",
+    "subtitle": "Everything you need — software, hardware, and after-sales service.",
+    "softwareTitle": "POS Software",
+    "softwareDesc": "Easy Restaurant POS — intelligent restaurant management system.",
+    "hardwareTitle": "Hardware",
+    "hardwareDesc": "High-quality POS hardware from leading brands.",
+    "serviceTitle": "Service",
+    "serviceDesc": "Installation, training, and after-sales support by professionals.",
+    "viewDetails": "View Details",
+    "contactLine": "Enquire & Get a Quote"
+  },
+
+  "software": {
+    "title": "Easy Restaurant POS",
+    "subtitle": "Complete Restaurant Management Software",
+    "featuresTitle": "Key Features",
+    "features": [
+      "Menu and price management",
+      "Table and zone management",
+      "Daily / Monthly / Annual sales reports",
+      "VAT 7% and tax invoice support",
+      "Offline mode",
+      "iPad / Android Tablet / Windows support",
+      "Membership and promotions",
+      "LINE and social media integration"
+    ],
+    "aiTitle": "Smart Eatery AI Add-on",
+    "aiSubtitle": "AI Technology for the Modern Restaurant",
+    "aiBadge": "NEW",
+    "aiFeatures": [
+      "Ask about your restaurant data in Thai via LINE",
+      "Analyse sales, top-selling items, and staff performance",
+      "Automated daily reports"
+    ],
+    "pricingTitle": "Pricing & Packages",
+    "pricingDesc": "Pricing to suit every restaurant size. Contact us for a quote.",
+    "pricingCta": "Request a Quote"
+  },
+
+  "hardware": {
+    "title": "POS Hardware",
+    "subtitle": "High-quality equipment from leading global brands",
+    "categories": {
+      "bundle": { "title": "Bundle Set", "desc": "Complete hardware packages for new restaurants, ready to use immediately." },
+      "terminal": { "title": "POS Terminal", "desc": "High-performance POS terminals built for heavy all-day use." },
+      "printer": { "title": "Printer", "desc": "High-speed, quiet receipt and kitchen printers." },
+      "cashDrawer": { "title": "Cash Drawer", "desc": "Standard, durable cash drawers with locking mechanism." },
+      "scanner": { "title": "Barcode Scanner", "desc": "Fast 1D/2D barcode scanning for all barcode types." },
+      "tablet": { "title": "Tablet / iPad", "desc": "Recommended iPad and Android Tablet models for POS use." },
+      "cardReader": { "title": "Card Reader", "desc": "Supports credit cards, debit cards, and QR Payment." },
+      "display": { "title": "Customer Display", "desc": "Customer-facing display screen for greater transparency." },
+      "monitor": { "title": "Touch Screen Monitor", "desc": "High-resolution, responsive touch screen monitors." },
+      "cpu": { "title": "CPU / Mini PC", "desc": "Durable, energy-efficient computers for retail use." },
+      "cctv": { "title": "CCTV", "desc": "High-resolution security cameras for your restaurant." },
+      "accessories": { "title": "Accessories", "desc": "Cables, stands, cases, and other accessories." }
+    },
+    "brandsTitle": "Brands We Carry",
+    "brands": ["Element", "HPRT", "ELO", "Bixolon", "Acer", "Newland"],
+    "cta": "Enquire About Pricing & Packages"
+  },
+
+  "service": {
+    "title": "Our Services",
+    "subtitle": "Professional team ready to support you from setup through after-sales care.",
+    "services": [
+      { "title": "On-site POS Installation", "desc": "Our team visits your restaurant, installs and tests the system until it's ready to use." },
+      { "title": "Staff Training", "desc": "Training sessions for owners and staff on using the system." },
+      { "title": "Maintenance & Repair", "desc": "Maintenance and repair service for all equipment throughout its lifespan." },
+      { "title": "Software Updates", "desc": "Regular new features and security patches." },
+      { "title": "Restaurant System Consulting", "desc": "Consultation on designing the right system for your business." },
+      { "title": "Hardware Warranty", "desc": "Full hardware warranty according to terms and conditions." }
+    ],
+    "areaTitle": "Service Area",
+    "areaDesc": "Nationwide across Thailand",
+    "cta": "Schedule a Team Visit"
+  },
+
+  "restaurantTypes": {
+    "title": "Suits Every Type of Business",
+    "subtitle": "Whatever type of restaurant you run, Smart Eatery has the right solution for you.",
+    "retail": {
+      "title": "Retail",
+      "desc": "Manage products, barcodes, and sales reports for all types of retail stores.",
+      "subTypes": ["General retail stores", "Pharmacies", "Massage / Spa / Service shops", "Factories"],
+      "features": [
+        "Fast barcode scanning",
+        "Inventory management",
+        "Receipt and tax invoice printing",
+        "Daily/monthly sales reports",
+        "Multi-branch support"
+      ]
+    },
+    "cafe": {
+      "title": "Small Restaurant / Café",
+      "desc": "Simple system for small restaurants. Affordable, start right away.",
+      "features": [
+        "Simple menu management",
+        "Single cashier setup",
+        "Receipt printing",
+        "Daily sales reports",
+        "Budget-friendly package"
+      ]
+    },
+    "general": {
+      "title": "General Restaurant",
+      "desc": "Table management, zones, kitchen printer, and staff tracking — everything included.",
+      "features": [
+        "Table and zone management",
+        "Kitchen printer",
+        "Staff performance tracking",
+        "Detailed sales reports",
+        "Membership and promotions"
+      ]
+    },
+    "large": {
+      "title": "Large Restaurant",
+      "desc": "Multi-zone, iPad ordering for staff, kitchen display, high-volume support.",
+      "features": [
+        "Multiple zones and areas",
+        "Staff iPad ordering",
+        "Kitchen Display System",
+        "High-volume order support",
+        "Real-time reporting"
+      ]
+    },
+    "buffet": {
+      "title": "Buffet Restaurant",
+      "desc": "Time-based billing, table turnover management, and item tracking.",
+      "features": [
+        "Time-based billing",
+        "Table turnover management",
+        "Item tracking",
+        "Time expiry alerts",
+        "Usage reporting"
+      ]
+    },
+    "franchise": {
+      "title": "Franchise",
+      "desc": "Multi-branch reporting, centralised menu management, and franchise dashboard.",
+      "features": [
+        "Consolidated multi-branch reports",
+        "Centralised menu management",
+        "Franchise dashboard",
+        "Centralised price and promotion control",
+        "Per-branch sales tracking"
+      ]
+    },
+    "cta": "View Solution for Your Restaurant",
+    "contactCta": "Speak to an Expert"
+  },
+
+  "blog": {
+    "title": "Blog",
+    "subtitle": "News, articles, and tips for restaurant owners",
+    "tabArticles": "Articles",
+    "tabVideos": "Video Reviews",
+    "tabFaq": "FAQ",
+    "readMore": "Read More",
+    "articles": [
+      { "title": "5 Reasons Your Restaurant Needs a POS System", "date": "15 January 2025", "excerpt": "How a POS system makes restaurant management easier, reduces errors, and increases revenue..." },
+      { "title": "iPad POS vs Windows POS — Which is Better?", "date": "8 January 2025", "excerpt": "Each platform has its pros and cons. Let's see which one suits your restaurant best..." },
+      { "title": "How to Get the Most Out of Your Sales Reports", "date": "2 January 2025", "excerpt": "Sales reports aren't just numbers — they help you make better business decisions..." },
+      { "title": "Thai Restaurant Trends 2025", "date": "25 December 2024", "excerpt": "What trends should Thai restaurant owners watch this year? We've summarised it all..." },
+      { "title": "Time-Based Buffet System: How to Use It Effectively", "date": "18 December 2024", "excerpt": "Good buffet time management can significantly increase revenue and reduce waste..." },
+      { "title": "Smart Eatery AI: Ask About Your Restaurant in Thai via LINE", "date": "10 December 2024", "excerpt": "The latest feature — ask about sales, top-selling items, or staff performance via LINE..." }
+    ],
+    "videos": [
+      { "title": "Easy Restaurant POS Review from a Real Restaurant Owner", "restaurant": "Krua Somchai Restaurant, Bangkok" },
+      { "title": "How to Install and Get Started with Smart Eatery", "restaurant": "Demonstrated by the Smart Eatery Team" },
+      { "title": "Time-Based Buffet Feature in Real Use", "restaurant": "International Buffet, Pattaya" },
+      { "title": "iPad Ordering System for Large Restaurants", "restaurant": "Mangkon Thong Restaurant, Chiang Mai" }
+    ],
+    "faqs": [
+      { "q": "What is Easy Restaurant POS?", "a": "Easy Restaurant POS is a restaurant and retail management software developed by Smart Eatery. It supports all restaurant sizes, from small cafés to large franchise chains." },
+      { "q": "What devices does it support?", "a": "It supports iPad, Android Tablet, and Windows PC. Works in both online and offline modes." },
+      { "q": "Is there a monthly fee?", "a": "We offer both one-time purchase and monthly subscription plans depending on the package selected. Contact us for pricing details." },
+      { "q": "What happens if the internet goes down?", "a": "No problem. The system supports offline mode and will sync data once the internet is restored." },
+      { "q": "How long does installation take?", "a": "Usually 1–3 hours, depending on the size and complexity of your restaurant." },
+      { "q": "Is after-sales service available?", "a": "Yes. Our team is ready to assist via LINE, phone, and on-site visits for urgent cases." },
+      { "q": "What is the AI system and how does it work?", "a": "Smart Eatery AI lets you ask questions about your restaurant in Thai via LINE, such as 'What are today's sales?' or 'What is the best-selling item?'" },
+      { "q": "Can I manage multiple branches?", "a": "Yes. The system supports multi-branch management with consolidated and per-branch reporting from a single screen." }
+    ]
+  },
+
+  "about": {
+    "title": "About Us",
+    "contactTitle": "Contact Us",
+    "contactLineCta": "Contact Us via LINE",
+    "tel": "Phone",
+    "email": "Email",
+    "line": "LINE",
+    "facebook": "Facebook",
+    "website": "Website",
+    "mapPlaceholder": "Office Location Map",
+    "hoursTitle": "Business Hours",
+    "hoursWeekday": "Monday – Friday",
+    "hoursWeekdayTime": "09:00 – 18:00",
+    "hoursSaturday": "Saturday",
+    "hoursSaturdayTime": "09:00 – 17:00",
+    "hoursSunday": "Sunday & Public Holidays",
+    "hoursSundayTime": "Closed",
+    "hoursNote": "Outside business hours, you can send a LINE message anytime — 24 hours a day.",
+    "clientsTitle": "Our Clients",
+    "clientsSubtitle": "500+ restaurants and businesses trust Smart Eatery",
+    "clientCats": {
+      "restaurant": "Restaurants",
+      "cafe": "Cafés",
+      "retail": "Retail Stores"
+    }
+  },
+
+  "common": {
+    "contactLine": "Contact via LINE",
+    "lineHandle": "@smarteatery",
+    "back": "Back",
+    "seeAll": "See All",
+    "recommended": "Recommended Package",
+    "new": "NEW"
+  }
+}

@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Brand CSS Variables ─────────────────────────────────────── */
+:root {
+  --navy:    #1a2744;
+  --primary: #2261b4;
+  --cyan:    #00b8c8;
+  --teal:    #41d3c4;
+  --amber:   #ff9500;
+  --line:    #06C755;
+  --white:   #ffffff;
+  --black:   #000000;
+
+  --brand-gradient: linear-gradient(135deg, #2261b4, #00b8c8, #41d3c4);
+
+  --font-heading: 'Bebas Neue', cursive;
+  --font-body:    'Sarabun', sans-serif;
+}
+
+/* ── Base Reset ──────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: #ffffff;
+  color: #1a2744;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Utility Classes ─────────────────────────────────────────── */
+
+.gradient-text {
+  background: var(--brand-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.card-accent {
+  border-top: 3px solid var(--teal);
+}
+
+/* Subtle grid pattern for dark sections */
+.geo-pattern {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Glassmorphism navbar */
+.glass {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: rgba(26, 39, 68, 0.85);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Floating square animations for hero */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50%       { transform: translateY(-20px) rotate(180deg); }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(45deg); }
+  50%       { transform: translateY(-30px) rotate(225deg); }
+}
+
+.float-1 { animation: float 6s ease-in-out infinite; }
+.float-2 { animation: floatSlow 9s ease-in-out infinite; animation-delay: -3s; }
+.float-3 { animation: float 7s ease-in-out infinite; animation-delay: -1.5s; }
+.float-4 { animation: floatSlow 11s ease-in-out infinite; animation-delay: -5s; }
+
+/* LINE button pulse ring */
+@keyframes lineRing {
+  0%   { transform: scale(1);   opacity: 0.7; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+.line-ring {
+  position: relative;
+}
+
+.line-ring::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: #06C755;
+  animation: lineRing 2s ease-out infinite;
+  z-index: -1;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: var(--teal); border-radius: 3px; }
